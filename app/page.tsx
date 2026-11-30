@@ -4,6 +4,7 @@ import Link from "next/link";
 import { CutGuide } from "@/components/cut-guide";
 import { Icon } from "@/components/icons";
 import { T } from "@/components/lang";
+import { LazyVideo } from "@/components/lazy-video";
 import { BestSellers, LocationGrid, PacksList } from "@/components/menu";
 import { DOORDASH, INSTAGRAM } from "@/lib/data";
 import { ldJson, storesJsonLd } from "@/lib/site";
@@ -73,6 +74,30 @@ export default function Home() {
           ))}
         </div>
       </div>
+
+      {/* ================= VIDEO ================= */}
+      <section className="section video-section" id="video">
+        <div className="wrap video-grid">
+          <div className="reveal">
+            <T className="script" k="vid.script">Así se hace</T>
+            <T as="h2" k="vid.h2">Step Inside Imperial</T>
+            <T as="p" className="lede" k="vid.lede">
+              Quesabirria crisping on the griddle, plates loaded fresh to order and a walk through our aisles — this is what a day at Imperial looks like.
+            </T>
+            <div className="hero-ctas">
+              <DD className="btn btn-red"><Icon name="bag" /><T k="cta.order">Order on DoorDash</T></DD>
+              <a className="btn btn-ghost" href="#locations"><Icon name="pin" /><T k="cta.find">Find a Store</T></a>
+            </div>
+          </div>
+          <div className="video-frame reveal">
+            <LazyVideo
+              src="/videos/inside-imperial.mp4"
+              poster="/images/taqueria-video-poster.webp"
+              label="Inside Imperial: quesabirria on the griddle, plates being made and a walk through the store"
+            />
+          </div>
+        </div>
+      </section>
 
       {/* ================= FOUR DEPARTMENTS ================= */}
       <section className="section wood-bg">

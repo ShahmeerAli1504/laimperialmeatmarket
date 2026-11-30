@@ -242,6 +242,12 @@ h3 { font-size: 22px; }
 .taq-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .taq-photos img { border-radius: 12px; border: 1px solid var(--line); aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
 .taq-photos img:nth-child(2) { transform: translateY(28px); }
+
+/* ---------- video ---------- */
+.video-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: clamp(28px, 5vw, 60px); align-items: center; }
+.video-frame { justify-self: center; width: 100%; max-width: 340px; }
+.video-frame video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); background: #000; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+@media (max-width: 900px) { .video-grid { grid-template-columns: 1fr; } .video-frame { max-width: 300px; } }
 .menu-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
 .mcard {
   display: flex; flex-direction: column; gap: 6px; padding: 20px; border-radius: 12px;
